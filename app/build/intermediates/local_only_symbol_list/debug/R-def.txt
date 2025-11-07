@@ -1,0 +1,36 @@
+R_DEF: Internal format may change without notice
+local
+id btnAdd
+id btnAttendance
+id btnDelete
+id btnManage
+id btnMonthly
+id btnPickDate
+id btnPickMonth
+id btnSave
+id btnSummary
+id checkPresent
+id editMilk
+id etName
+id recyclerView
+id rvMonthly
+id rvPeople
+id spinnerRole
+id tvDate
+id tvDays
+id tvMilk
+id tvMonth
+id tvName
+id tvRole
+id txtMilk
+id txtName
+id txtWorkers
+layout activity_attendance
+layout activity_main
+layout activity_manage_people
+layout activity_monthly_report
+layout activity_summary
+layout item_monthly_row
+layout item_person
+layout item_person_manage
+style AppTheme
