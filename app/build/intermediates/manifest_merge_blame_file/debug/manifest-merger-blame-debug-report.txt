@@ -20,43 +20,43 @@
 15-->[androidx.core:core:1.9.0] C:\Users\dev\.gradle\caches\8.12\transforms\6743cb5246d222a263a575759be8a733\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
 16
 17    <application
-17-->C:\Users\dev\Downloads\AttendanceApp_Final_v31\app\src\main\AndroidManifest.xml:4:5-19:19
+17-->C:\Users\dev\Documents\projects\repo\wokring-code\AttendanceApp_Final_v31\app\src\main\AndroidManifest.xml:4:5-19:19
 18        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
 18-->[androidx.core:core:1.9.0] C:\Users\dev\.gradle\caches\8.12\transforms\6743cb5246d222a263a575759be8a733\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
 19        android:debuggable="true"
 20        android:extractNativeLibs="false"
-21        android:label="AttendanceApp"
-21-->C:\Users\dev\Downloads\AttendanceApp_Final_v31\app\src\main\AndroidManifest.xml:5:9-38
+21        android:label="ProductMonitoring"
+21-->C:\Users\dev\Documents\projects\repo\wokring-code\AttendanceApp_Final_v31\app\src\main\AndroidManifest.xml:5:9-42
 22        android:testOnly="true"
 23        android:theme="@style/AppTheme" >
-23-->C:\Users\dev\Downloads\AttendanceApp_Final_v31\app\src\main\AndroidManifest.xml:6:9-40
+23-->C:\Users\dev\Documents\projects\repo\wokring-code\AttendanceApp_Final_v31\app\src\main\AndroidManifest.xml:6:9-40
 24        <activity android:name="com.example.attendanceapp.MonthlyReportActivity" />
-24-->C:\Users\dev\Downloads\AttendanceApp_Final_v31\app\src\main\AndroidManifest.xml:8:9-59
-24-->C:\Users\dev\Downloads\AttendanceApp_Final_v31\app\src\main\AndroidManifest.xml:8:19-56
+24-->C:\Users\dev\Documents\projects\repo\wokring-code\AttendanceApp_Final_v31\app\src\main\AndroidManifest.xml:8:9-59
+24-->C:\Users\dev\Documents\projects\repo\wokring-code\AttendanceApp_Final_v31\app\src\main\AndroidManifest.xml:8:19-56
 25        <activity android:name="com.example.attendanceapp.SummaryActivity" />
-25-->C:\Users\dev\Downloads\AttendanceApp_Final_v31\app\src\main\AndroidManifest.xml:9:9-53
-25-->C:\Users\dev\Downloads\AttendanceApp_Final_v31\app\src\main\AndroidManifest.xml:9:19-50
+25-->C:\Users\dev\Documents\projects\repo\wokring-code\AttendanceApp_Final_v31\app\src\main\AndroidManifest.xml:9:9-53
+25-->C:\Users\dev\Documents\projects\repo\wokring-code\AttendanceApp_Final_v31\app\src\main\AndroidManifest.xml:9:19-50
 26        <activity android:name="com.example.attendanceapp.AttendanceActivity" />
-26-->C:\Users\dev\Downloads\AttendanceApp_Final_v31\app\src\main\AndroidManifest.xml:10:9-56
-26-->C:\Users\dev\Downloads\AttendanceApp_Final_v31\app\src\main\AndroidManifest.xml:10:19-53
+26-->C:\Users\dev\Documents\projects\repo\wokring-code\AttendanceApp_Final_v31\app\src\main\AndroidManifest.xml:10:9-56
+26-->C:\Users\dev\Documents\projects\repo\wokring-code\AttendanceApp_Final_v31\app\src\main\AndroidManifest.xml:10:19-53
 27        <activity android:name="com.example.attendanceapp.ManagePeopleActivity" />
-27-->C:\Users\dev\Downloads\AttendanceApp_Final_v31\app\src\main\AndroidManifest.xml:11:9-58
-27-->C:\Users\dev\Downloads\AttendanceApp_Final_v31\app\src\main\AndroidManifest.xml:11:19-55
+27-->C:\Users\dev\Documents\projects\repo\wokring-code\AttendanceApp_Final_v31\app\src\main\AndroidManifest.xml:11:9-58
+27-->C:\Users\dev\Documents\projects\repo\wokring-code\AttendanceApp_Final_v31\app\src\main\AndroidManifest.xml:11:19-55
 28        <activity
-28-->C:\Users\dev\Downloads\AttendanceApp_Final_v31\app\src\main\AndroidManifest.xml:12:9-17:20
+28-->C:\Users\dev\Documents\projects\repo\wokring-code\AttendanceApp_Final_v31\app\src\main\AndroidManifest.xml:12:9-17:20
 29            android:name="com.example.attendanceapp.MainActivity"
-29-->C:\Users\dev\Downloads\AttendanceApp_Final_v31\app\src\main\AndroidManifest.xml:12:19-47
+29-->C:\Users\dev\Documents\projects\repo\wokring-code\AttendanceApp_Final_v31\app\src\main\AndroidManifest.xml:12:19-47
 30            android:exported="true" >
-30-->C:\Users\dev\Downloads\AttendanceApp_Final_v31\app\src\main\AndroidManifest.xml:12:48-71
+30-->C:\Users\dev\Documents\projects\repo\wokring-code\AttendanceApp_Final_v31\app\src\main\AndroidManifest.xml:12:48-71
 31            <intent-filter>
-31-->C:\Users\dev\Downloads\AttendanceApp_Final_v31\app\src\main\AndroidManifest.xml:13:13-16:29
+31-->C:\Users\dev\Documents\projects\repo\wokring-code\AttendanceApp_Final_v31\app\src\main\AndroidManifest.xml:13:13-16:29
 32                <action android:name="android.intent.action.MAIN" />
-32-->C:\Users\dev\Downloads\AttendanceApp_Final_v31\app\src\main\AndroidManifest.xml:14:17-69
-32-->C:\Users\dev\Downloads\AttendanceApp_Final_v31\app\src\main\AndroidManifest.xml:14:25-66
+32-->C:\Users\dev\Documents\projects\repo\wokring-code\AttendanceApp_Final_v31\app\src\main\AndroidManifest.xml:14:17-69
+32-->C:\Users\dev\Documents\projects\repo\wokring-code\AttendanceApp_Final_v31\app\src\main\AndroidManifest.xml:14:25-66
 33
 34                <category android:name="android.intent.category.LAUNCHER" />
-34-->C:\Users\dev\Downloads\AttendanceApp_Final_v31\app\src\main\AndroidManifest.xml:15:17-77
-34-->C:\Users\dev\Downloads\AttendanceApp_Final_v31\app\src\main\AndroidManifest.xml:15:27-74
+34-->C:\Users\dev\Documents\projects\repo\wokring-code\AttendanceApp_Final_v31\app\src\main\AndroidManifest.xml:15:17-77
+34-->C:\Users\dev\Documents\projects\repo\wokring-code\AttendanceApp_Final_v31\app\src\main\AndroidManifest.xml:15:27-74
 35            </intent-filter>
 36        </activity>
 37

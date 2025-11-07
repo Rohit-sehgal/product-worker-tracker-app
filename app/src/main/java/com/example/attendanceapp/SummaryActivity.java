@@ -1,6 +1,7 @@
 package com.example.attendanceapp;
 
 import androidx.appcompat.app.AppCompatActivity;
+
 import android.app.DatePickerDialog;
 import android.os.Bundle;
 import android.widget.Button;
@@ -9,7 +10,9 @@ import android.widget.TextView;
 import java.time.LocalDate;
 import java.time.format.DateTimeFormatter;
 import java.util.Calendar;
+import java.util.HashMap;
 import java.util.List;
+import java.util.Map;
 
 public class SummaryActivity extends AppCompatActivity {
     TextView tvDate, txtWorkers, txtMilk;
@@ -30,35 +33,39 @@ public class SummaryActivity extends AppCompatActivity {
 
         btnPick.setOnClickListener(v -> {
             DatePickerDialog dp = new DatePickerDialog(SummaryActivity.this,
-                (view, year, month, dayOfMonth) -> {
-                    LocalDate d = LocalDate.of(year, month+1, dayOfMonth);
-                    String date = d.format(DateTimeFormatter.ISO_DATE);
-                    tvDate.setText(date);
-                    loadSummary(date);
-                }, c.get(Calendar.YEAR), c.get(Calendar.MONTH), c.get(Calendar.DAY_OF_MONTH));
+                    (view, year, month, dayOfMonth) -> {
+                        LocalDate d = LocalDate.of(year, month + 1, dayOfMonth);
+                        String date = d.format(DateTimeFormatter.ISO_DATE);
+                        tvDate.setText(date);
+                        loadSummary(date);
+                    }, c.get(Calendar.YEAR), c.get(Calendar.MONTH), c.get(Calendar.DAY_OF_MONTH));
             dp.show();
         });
 
         loadSummary(today);
     }
 
-    private void loadSummary(String date){
+    private void loadSummary(String date) {
         Storage storage = new Storage(this);
         List<PersonModel> list = storage.loadAttendanceForDate(date);
-        int present = 0; float milkTotal = 0f; float workerTotal = 0f;
-        if(list != null){
-            for(PersonModel p : list){
-                if(p.present) present++;
-                try{
-                    if(p.role.equalsIgnoreCase("milkman")) {
-                        milkTotal += Float.parseFloat(p.milkQty.isEmpty() ? "0" : p.milkQty);
+        StringBuilder productBuilder = new StringBuilder();
+        StringBuilder workerBuilder = new StringBuilder();
+        if (list != null) {
+            for (PersonModel p : list) {
+                try {
+                    if (p.role.equalsIgnoreCase("product")) {
+                        productBuilder.append(String.format("Total %s Quantity :  %s", p.name, Float.parseFloat(p.milkQty.isEmpty() ? "0" : p.milkQty)));
+                        productBuilder.append("\n");
                     }else {
-                        workerTotal += Float.parseFloat(p.milkQty.isEmpty() ? "0" : p.milkQty);
+                        workerBuilder.append("\n");
+                        workerBuilder.append(String.format("%s Present :  %s day", p.name, Float.parseFloat(p.milkQty.isEmpty() ? "0" : p.milkQty)));
+                        workerBuilder.append("\n");
                     }
-                } catch(Exception e){}
+                } catch (Exception e) {
+                }
             }
         }
-        txtWorkers.setText("Total workers Present on " + date + ": " + workerTotal);
-        txtMilk.setText("Total Milk: " + milkTotal + " L");
+        txtWorkers.setText(workerBuilder);
+        txtMilk.setText(productBuilder);
     }
 }

@@ -34,10 +34,8 @@ public class AttendanceActivity extends AppCompatActivity {
         if(people.isEmpty()){
             // default sample people
             people = new ArrayList<>();
-            people.add(new PersonModel(System.currentTimeMillis(), "Raju", "WORKER"));
-            people.add(new PersonModel(System.currentTimeMillis()+1, "Shyam", "WORKER"));
-            people.add(new PersonModel(System.currentTimeMillis()+2, "Mohan", "MILKMAN"));
-            people.add(new PersonModel(System.currentTimeMillis()+3, "Hari", "MILKMAN"));
+            people.add(new PersonModel(System.currentTimeMillis(), "Raju", "WORKER","0.0"));
+
         }
 
         tvDate = findViewById(R.id.tvDate);
@@ -82,7 +80,7 @@ public class AttendanceActivity extends AppCompatActivity {
             if(!base.isEmpty()){
                 people = new ArrayList<>();
                 for(PersonModel p : base){
-                    PersonModel copy = new PersonModel(p.id, p.name, p.role);
+                    PersonModel copy = new PersonModel(p.id, p.name, p.role,p.defaultValue);
                     people.add(copy);
                 }
             }

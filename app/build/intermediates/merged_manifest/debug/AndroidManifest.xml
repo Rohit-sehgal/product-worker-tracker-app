@@ -18,7 +18,7 @@
         android:appComponentFactory="androidx.core.app.CoreComponentFactory"
         android:debuggable="true"
         android:extractNativeLibs="false"
-        android:label="AttendanceApp"
+        android:label="ProductMonitoring"
         android:testOnly="true"
         android:theme="@style/AppTheme" >
         <activity android:name="com.example.attendanceapp.MonthlyReportActivity" />

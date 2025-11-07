@@ -27,8 +27,9 @@ public class ManagePeopleActivity extends AppCompatActivity {
         people = storage.loadPeople();
 
         EditText etName = findViewById(R.id.etName);
+        EditText etValue = findViewById(R.id.etValue);
         Spinner sp = findViewById(R.id.spinnerRole);
-        sp.setAdapter(new ArrayAdapter<>(this, android.R.layout.simple_spinner_item, new String[]{"WORKER","MILKMAN"}));
+        sp.setAdapter(new ArrayAdapter<>(this, android.R.layout.simple_spinner_item, new String[]{"WORKER","PRODUCT"}));
 
         Button btnAdd = findViewById(R.id.btnAdd);
         RecyclerView rv = findViewById(R.id.rvPeople);
@@ -39,9 +40,10 @@ public class ManagePeopleActivity extends AppCompatActivity {
         btnAdd.setOnClickListener(v -> {
             String name = etName.getText().toString().trim();
             String role = sp.getSelectedItem().toString();
+            String defaultVal= etValue.getText().toString().trim();
             if(name.isEmpty()){ Toast.makeText(this, "Enter name", Toast.LENGTH_SHORT).show(); return; }
             long id = System.currentTimeMillis();
-            PersonModel p = new PersonModel(id, name, role);
+            PersonModel p = new PersonModel(id, name, role,defaultVal);
             people.add(p);
             storage.savePeople(people);
             adapter.notifyDataSetChanged();

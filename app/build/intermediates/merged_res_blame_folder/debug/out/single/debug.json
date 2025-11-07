@@ -1,34 +1,38 @@
 [
     {
-        "merged": "com.example.attendanceapp-merged_res-22:/layout_activity_attendance.xml.flat",
-        "source": "com.example.attendanceapp-main-24:/layout/activity_attendance.xml"
+        "merged": "C:\\Users\\dev\\.gradle\\daemon\\8.12\\com.example.attendanceapp-merged_res-22:\\layout_item_person_manage.xml.flat",
+        "source": "C:\\Users\\dev\\.gradle\\daemon\\8.12\\com.example.attendanceapp-main-24:\\layout\\item_person_manage.xml"
     },
     {
-        "merged": "com.example.attendanceapp-merged_res-22:/layout_item_person_manage.xml.flat",
-        "source": "com.example.attendanceapp-main-24:/layout/item_person_manage.xml"
+        "merged": "C:\\Users\\dev\\.gradle\\daemon\\8.12\\com.example.attendanceapp-merged_res-22:\\layout_item_person.xml.flat",
+        "source": "C:\\Users\\dev\\.gradle\\daemon\\8.12\\com.example.attendanceapp-main-24:\\layout\\item_person.xml"
     },
     {
-        "merged": "com.example.attendanceapp-merged_res-22:/layout_item_monthly_row.xml.flat",
-        "source": "com.example.attendanceapp-main-24:/layout/item_monthly_row.xml"
+        "merged": "C:\\Users\\dev\\.gradle\\daemon\\8.12\\com.example.attendanceapp-merged_res-22:\\layout_activity_summary.xml.flat",
+        "source": "C:\\Users\\dev\\.gradle\\daemon\\8.12\\com.example.attendanceapp-main-24:\\layout\\activity_summary.xml"
     },
     {
-        "merged": "com.example.attendanceapp-merged_res-22:/layout_activity_summary.xml.flat",
-        "source": "com.example.attendanceapp-main-24:/layout/activity_summary.xml"
+        "merged": "C:\\Users\\dev\\.gradle\\daemon\\8.12\\com.example.attendanceapp-merged_res-22:\\layout_activity_manage_people.xml.flat",
+        "source": "C:\\Users\\dev\\.gradle\\daemon\\8.12\\com.example.attendanceapp-main-24:\\layout\\activity_manage_people.xml"
     },
     {
-        "merged": "com.example.attendanceapp-merged_res-22:/layout_item_person.xml.flat",
-        "source": "com.example.attendanceapp-main-24:/layout/item_person.xml"
+        "merged": "C:\\Users\\dev\\.gradle\\daemon\\8.12\\com.example.attendanceapp-merged_res-22:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\dev\\.gradle\\daemon\\8.12\\com.example.attendanceapp-main-24:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\dev\\.gradle\\daemon\\8.12\\com.example.attendanceapp-merged_res-22:\\layout_activity_attendance.xml.flat",
+        "source": "C:\\Users\\dev\\.gradle\\daemon\\8.12\\com.example.attendanceapp-main-24:\\layout\\activity_attendance.xml"
+    },
+    {
+        "merged": "C:\\Users\\dev\\.gradle\\daemon\\8.12\\com.example.attendanceapp-merged_res-22:\\layout_activity_monthly_report.xml.flat",
+        "source": "C:\\Users\\dev\\.gradle\\daemon\\8.12\\com.example.attendanceapp-main-24:\\layout\\activity_monthly_report.xml"
     },
     {
         "merged": "com.example.attendanceapp-merged_res-22:/layout_activity_manage_people.xml.flat",
         "source": "com.example.attendanceapp-main-24:/layout/activity_manage_people.xml"
     },
     {
-        "merged": "com.example.attendanceapp-merged_res-22:/layout_activity_monthly_report.xml.flat",
-        "source": "com.example.attendanceapp-main-24:/layout/activity_monthly_report.xml"
-    },
-    {
-        "merged": "com.example.attendanceapp-merged_res-22:/layout_activity_main.xml.flat",
-        "source": "com.example.attendanceapp-main-24:/layout/activity_main.xml"
+        "merged": "C:\\Users\\dev\\.gradle\\daemon\\8.12\\com.example.attendanceapp-merged_res-22:\\layout_item_monthly_row.xml.flat",
+        "source": "C:\\Users\\dev\\.gradle\\daemon\\8.12\\com.example.attendanceapp-main-24:\\layout\\item_monthly_row.xml"
     }
 ]

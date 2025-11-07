@@ -12,6 +12,7 @@ id btnSummary
 id checkPresent
 id editMilk
 id etName
+id etValue
 id recyclerView
 id rvMonthly
 id rvPeople
