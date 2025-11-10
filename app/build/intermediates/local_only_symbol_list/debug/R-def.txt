@@ -9,7 +9,6 @@ id btnPickDate
 id btnPickMonth
 id btnSave
 id btnSummary
-id calendarView
 id checkPresent
 id editMilk
 id etName

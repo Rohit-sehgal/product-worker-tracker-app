@@ -19,7 +19,6 @@
         android:debuggable="true"
         android:extractNativeLibs="false"
         android:label="ProductMonitoring"
-        android:testOnly="true"
         android:theme="@style/AppTheme" >
         <activity android:name="com.example.attendanceapp.MonthlyReportActivity" />
         <activity android:name="com.example.attendanceapp.SummaryActivity" />
